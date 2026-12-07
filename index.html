@@ -102,6 +102,7 @@ body{font-family:"JetBrains Mono","Cascadia Mono",Consolas,"Liberation Mono",mon
   document.addEventListener('click',scheduleCaret);
   document.getElementById('shell').addEventListener('submit',scheduleCaret);
   window.addEventListener('resize',scheduleCaret);
+  field.focus({preventScroll:true});
   syncCaret();
 })();
 </script>
